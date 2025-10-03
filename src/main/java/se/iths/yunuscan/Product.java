@@ -1,6 +1,8 @@
 package se.iths.yunuscan;
 
 
+import java.util.Scanner;
+
 //abstract class determines what products should have
 public abstract class Product {
     //felts or Variables
@@ -8,7 +10,7 @@ public abstract class Product {
     private String Title;
     private double Price;
     private String Description;
-
+    public Scanner scan = new Scanner(System.in);
 
     public Product(int articleNumber, String title, double price, String description) {
         this.ArticleNumber = articleNumber;
