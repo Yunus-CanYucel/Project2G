@@ -10,7 +10,7 @@ public abstract class Product {
     private String Title;
     private String Price;
     private String Description;
-    public Scanner scan = new Scanner(System.in);
+
 
     public Product(int articleNumber, String title, String price, String description) {
         this.ArticleNumber = articleNumber;
