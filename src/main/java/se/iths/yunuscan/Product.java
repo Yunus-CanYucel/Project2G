@@ -8,14 +8,14 @@ public abstract class Product {
     //felts or Variables
     private int ArticleNumber;
     private String Title;
-    private double Price;
+    private String Price;
     private String Description;
     public Scanner scan = new Scanner(System.in);
 
-    public Product(int articleNumber, String title, double price, String description) {
+    public Product(int articleNumber, String title, String price, String description) {
         this.ArticleNumber = articleNumber;
         this.Title = title;
-        this.Price = price;
+        this.Price = "$"+ price;
         this.Description = description;
     }
 
@@ -26,7 +26,7 @@ public abstract class Product {
     public String getTitle() {
         return Title;
     }
-    public double getPrice() {
+    public String getPrice() {
         return Price;
     }
     public String getDescription() {
@@ -41,7 +41,7 @@ public abstract class Product {
         this.Title = title;
     }
     public void setPrice(double price) {
-        this.Price = price;
+        this.Price = "$"+ price;
     }
     public void setDescription(String description) {
         this.Description = description;
